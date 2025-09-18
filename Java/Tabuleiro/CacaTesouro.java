@@ -39,7 +39,8 @@ public class CacaTesouro {
 
             // Ler coordenadas com validação
             while (true) {
-                System.out.print("\nTentativa " + t + " - Digite a linha e coluna separadas por espaço (0-"
+                System.out.print("\nTentativa " + t
+                        + " - Digite a linha e coluna com numeros no intervalo de 0 ate 4 separadas por espaço (0-"
                         + (linhas - 1) + " 0-" + (colunas - 1) + "): ");
                 String linhaColuna = entrada.nextLine();
                 String[] partes = linhaColuna.trim().split("\\s+");

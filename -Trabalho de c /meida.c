@@ -7,7 +7,7 @@ int main()
 
     for (int i = 0; i < 3; i++)
     {
-        printf("Digite a %da nota: ", i + 1);
+        printf("Digite a nota: ", i + 1);
         if (scanf("%f", &notas[i]) != 1)
         {
             printf("Entrada inválida. Por favor, digite um número decimal.\n");
